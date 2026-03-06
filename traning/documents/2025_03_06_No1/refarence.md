@@ -27,9 +27,7 @@
 # 4.Python基礎
 ## 1.変数宣言
 
-
 ## 2.if文
-ifの右隣にある式がTRUEかFALSE
 
 ## 3.for文
 

@@ -1,7 +1,10 @@
 *** Settings ***
-Library    robot.py
+Library    robot_test.Test
 
 *** Test Cases ***        # ヘッダ
-test
-    ${result}=    Create Session Test
+ネットワーク機器からlogを取ります
+    ${result}=    Create Session Test1
+    Log    ${result}
+
+    ${result}=    Create Session Test2
     Log    ${result}
