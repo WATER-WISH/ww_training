@@ -1,15 +1,12 @@
-# if文の基礎
-def value_counter(_target:int=0, _current:int=None) -> bool|None:
-    if _current is None:
-        return None
+import network
 
-    if _target <= _current:
-        return True
-
-    return False
-
+def value_counter(_a, _b):
+    total = _a + _b
+    return total
+    print("Aaa")
 
 
 if __name__ == "__main__":
-    # if文の基礎
-    print(value_counter(_target=6,_current=3))
+    print(value_counter(_a=3,_b=6))
+
+
